@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mestre das Charadas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="palco">
+    <h1>🎭 Mestre das Charadas</h1>
+    <p class="subtitulo">Responda por voz... se tiver coragem.</p>
+
+    <div class="status" id="status">Pronto para começar</div>
+
+    <section class="cartao charada-area">
+      <h2>Charada</h2>
+      <p id="charada-texto">Clique em "Nova charada" para o Mestre te desafiar!</p>
+    </section>
+
+    <section class="cartao resposta-area" id="resposta-area" hidden>
+      <h2>Sua resposta</h2>
+      <p id="transcricao-texto"></p>
+    </section>
+
+    <section class="cartao dica-area" id="dica-area" hidden>
+      <h2>💡 Dica do Mestre</h2>
+      <p id="dica-texto"></p>
+    </section>
+
+    <div class="contador">Tentativas: <span id="contador-tentativas">0</span></div>
+
+    <div class="botoes">
+      <button id="btn-nova-charada">🎲 Nova charada</button>
+      <button id="btn-responder" disabled>🎤 Responder</button>
+      <button id="btn-dica" disabled>💡 Pedir dica</button>
+      <button id="btn-desistir" class="botao-desistir" disabled>🏳️ Desistir</button>
+    </div>
+
+    <div class="fallback-area" id="fallback-area" hidden>
+      <p class="aviso-fallback">
+        Seu navegador não suporta reconhecimento de voz. Digite sua resposta:
+      </p>
+      <div class="fallback-input">
+        <input type="text" id="input-resposta" placeholder="Digite sua resposta aqui" disabled>
+        <button id="btn-enviar-texto" disabled>Enviar</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

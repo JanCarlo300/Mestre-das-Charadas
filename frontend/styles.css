@@ -1,0 +1,151 @@
+:root {
+  --cor-fundo: #1b1024;
+  --cor-palco: #2a1640;
+  --cor-destaque: #ffb703;
+  --cor-destaque-2: #e63946;
+  --cor-texto: #f4f1ee;
+  --cor-cartao: #3a1f5c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, var(--cor-palco), var(--cor-fundo));
+  color: var(--cor-texto);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  padding: 24px;
+}
+
+.palco {
+  max-width: 640px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 4px;
+  text-shadow: 0 0 12px var(--cor-destaque);
+}
+
+.subtitulo {
+  margin-top: 0;
+  color: #d7c9f1;
+  font-style: italic;
+}
+
+.status {
+  margin: 16px auto;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  display: inline-block;
+  font-size: 0.95rem;
+}
+
+.cartao {
+  background: var(--cor-cartao);
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin: 16px 0;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  text-align: left;
+}
+
+.cartao h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cor-destaque);
+}
+
+.cartao p {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.dica-area p {
+  color: #ffe5a3;
+}
+
+.contador {
+  margin: 12px 0;
+  font-weight: 600;
+  color: #d7c9f1;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--cor-destaque);
+  color: #2a1640;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#btn-responder {
+  background: var(--cor-destaque-2);
+  color: white;
+}
+
+.botao-desistir {
+  background: transparent;
+  color: #d7c9f1;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.fallback-area {
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+}
+
+.aviso-fallback {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: #d7c9f1;
+}
+
+.fallback-input {
+  display: flex;
+  gap: 8px;
+}
+
+.fallback-input input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "c001",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: tem dentes mas não morde?",
+    "resposta": "pente",
+    "sinonimos_aceitos": ["pente", "pentinho"]
+  },
+  {
+    "id": "c002",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: quanto mais se tira, maior fica?",
+    "resposta": "buraco",
+    "sinonimos_aceitos": ["buraco", "cova", "poço"]
+  },
+  {
+    "id": "c003",
+    "tema": "natureza",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: cai de pé e corre sentado?",
+    "resposta": "chuva",
+    "sinonimos_aceitos": ["chuva", "agua da chuva"]
+  },
+  {
+    "id": "c004",
+    "tema": "animais",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: tem coroa mas não é rei, vive na água e não é peixe?",
+    "resposta": "tartaruga",
+    "sinonimos_aceitos": ["tartaruga", "jabuti"]
+  },
+  {
+    "id": "c005",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: tem boca e não fala, tem leito e não dorme?",
+    "resposta": "rio",
+    "sinonimos_aceitos": ["rio"]
+  },
+  {
+    "id": "c006",
+    "tema": "logica",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: quanto mais você tira, mais aumenta?",
+    "resposta": "buraco",
+    "sinonimos_aceitos": ["buraco", "cova"]
+  },
+  {
+    "id": "c007",
+    "tema": "trocadilhos",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o contrário de \"diferente\"?",
+    "resposta": "deferente",
+    "sinonimos_aceitos": ["deferente"]
+  },
+  {
+    "id": "c008",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: tem cabeça e não tem juízo, tem corpo e não tem alma?",
+    "resposta": "alfinete",
+    "sinonimos_aceitos": ["alfinete"]
+  },
+  {
+    "id": "c009",
+    "tema": "natureza",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: nasce no campo, balança no vento e quando seca vai pro forno?",
+    "resposta": "trigo",
+    "sinonimos_aceitos": ["trigo"]
+  },
+  {
+    "id": "c010",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: anda o dia todo e fica numa esquina só?",
+    "resposta": "relogio",
+    "sinonimos_aceitos": ["relogio", "relógio"]
+  },
+  {
+    "id": "c011",
+    "tema": "objetos",
+    "dificuldade": "dificil",
+    "pergunta": "O que é, o que é: tem uma perna só e fica em pé o dia todo, e à noite ainda guarda a casa?",
+    "resposta": "guarda-chuva",
+    "sinonimos_aceitos": ["guarda-chuva", "guarda chuva"]
+  },
+  {
+    "id": "c012",
+    "tema": "logica",
+    "dificuldade": "dificil",
+    "pergunta": "O que é, o que é: quanto mais seco, mais molhado fica?",
+    "resposta": "toalha",
+    "sinonimos_aceitos": ["toalha"]
+  },
+  {
+    "id": "c013",
+    "tema": "trocadilhos",
+    "dificuldade": "medio",
+    "pergunta": "Qual é o animal que tem mais sorte no jogo de cartas?",
+    "resposta": "gato",
+    "sinonimos_aceitos": ["gato"]
+  },
+  {
+    "id": "c014",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: serve para cortar mas não tem fio nem lâmina, e fica na mesa de costura?",
+    "resposta": "tesoura",
+    "sinonimos_aceitos": ["tesoura"]
+  },
+  {
+    "id": "c015",
+    "tema": "natureza",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: dá flor mas não dá fruto, e enfeita o jardim?",
+    "resposta": "rosa",
+    "sinonimos_aceitos": ["rosa", "flor"]
+  },
+  {
+    "id": "c016",
+    "tema": "animais",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: vive em bando, voa em forma de V e migra no inverno?",
+    "resposta": "ganso",
+    "sinonimos_aceitos": ["ganso", "gansos", "ave migratória"]
+  },
+  {
+    "id": "c017",
+    "tema": "logica",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: quanto mais você usa, menos sobra, e serve para escrever?",
+    "resposta": "lapis",
+    "sinonimos_aceitos": ["lapis", "lápis"]
+  },
+  {
+    "id": "c018",
+    "tema": "objetos",
+    "dificuldade": "dificil",
+    "pergunta": "O que é, o que é: tem chave mas não abre porta, tem corda mas não amarra nada, e marca o tempo?",
+    "resposta": "relogio de corda",
+    "sinonimos_aceitos": ["relogio de corda", "relógio de corda", "relogio", "relógio"]
+  },
+  {
+    "id": "c019",
+    "tema": "trocadilhos",
+    "dificuldade": "facil",
+    "pergunta": "Qual é o time de futebol que tem cheiro de comida?",
+    "resposta": "vasco",
+    "sinonimos_aceitos": ["vasco"]
+  },
+  {
+    "id": "c020",
+    "tema": "objetos",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: tem páginas mas não é livro, tem capa mas não esconde nada, e guarda suas anotações?",
+    "resposta": "caderno",
+    "sinonimos_aceitos": ["caderno", "agenda"]
+  },
+  {
+    "id": "c021",
+    "tema": "natureza",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: sobe quando a chuva cai e desce quando o sol aparece, mede o tempo?",
+    "resposta": "nivel do rio",
+    "sinonimos_aceitos": ["nivel do rio", "nível do rio", "nivel da agua", "nível da água"]
+  },
+  {
+    "id": "c022",
+    "tema": "animais",
+    "dificuldade": "dificil",
+    "pergunta": "O que é, o que é: troca de casa sem se mudar, e carrega o lar nas costas?",
+    "resposta": "caracol",
+    "sinonimos_aceitos": ["caracol", "caramujo"]
+  },
+  {
+    "id": "c023",
+    "tema": "logica",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: tem dois braços mas não abraça, fica na parede e marca a hora?",
+    "resposta": "relogio de parede",
+    "sinonimos_aceitos": ["relogio de parede", "relógio de parede", "relogio", "relógio"]
+  },
+  {
+    "id": "c024",
+    "tema": "objetos",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: tem dentes, vive na boca, mas não é dente de verdade e serve pra comer?",
+    "resposta": "garfo",
+    "sinonimos_aceitos": ["garfo"]
+  },
+  {
+    "id": "c025",
+    "tema": "trocadilhos",
+    "dificuldade": "dificil",
+    "pergunta": "Qual é a parte do carro que mais reclama?",
+    "resposta": "buzina",
+    "sinonimos_aceitos": ["buzina"]
+  },
+  {
+    "id": "c026",
+    "tema": "natureza",
+    "dificuldade": "facil",
+    "pergunta": "O que é, o que é: ilumina a noite mas não é o sol, e muda de forma ao longo do mês?",
+    "resposta": "lua",
+    "sinonimos_aceitos": ["lua"]
+  },
+  {
+    "id": "c027",
+    "tema": "objetos",
+    "dificuldade": "medio",
+    "pergunta": "O que é, o que é: tem teclas mas não faz música, tem tela mas não é televisão?",
+    "resposta": "computador",
+    "sinonimos_aceitos": ["computador", "notebook", "pc"]
+  }
+]
