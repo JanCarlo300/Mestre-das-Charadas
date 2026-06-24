@@ -122,24 +122,6 @@ frontend/
   app.js         # Web Speech API + chamadas à API
 ```
 
-## Roteiro de demonstração (2 minutos)
-
-1. **(15s)** Suba o servidor com o comando único (`uvicorn backend.main:app
-   --reload`) e abra `http://localhost:8000` — mostre que é um único
-   comando, sem build step.
-2. **(20s)** Clique em "Nova charada": o Mestre fala a charada em voz alta
-   (TTS) — destaque que ela veio do acervo via RAG (ChromaDB), não foi
-   inventada pelo modelo.
-3. **(30s)** Responda errado de propósito por voz (STT): mostre a reação
-   debochada e a dica progressiva aparecendo após a segunda tentativa.
-4. **(20s)** Peça uma dica extra com o botão "Pedir dica" (nível sobe) e
-   depois responda certo, usando um sinônimo da resposta (não a palavra
-   exata) — mostre que o Agente Avaliador entende sinônimos.
-5. **(15s)** Em uma nova charada, clique em "Desistir" para mostrar a
-   revelação debochada da resposta.
-6. **(20s)** Encerre explicando rapidamente a arquitetura: 3 agentes
-   LangChain separados, RAG com ChromaDB, voz 100% nativa do navegador (Web
-   Speech API), backend FastAPI.
 
 ## Notas técnicas
 
